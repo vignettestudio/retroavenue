@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RETRO AVENUE — 계정 및 데이터 삭제 안내 / Account Deletion</title>
+  <style>
+  :root {
+    --bg: #0b0e17;
+    --card: #131929;
+    --border: #25304d;
+    --text: #e8edf8;
+    --muted: #9aa7c2;
+    --accent: #38e8ff;
+    --accent2: #ff4fd8;
+    --warn: #ffb84d;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo", "Noto Sans KR", Roboto, sans-serif;
+    background: radial-gradient(circle at top, #17203a 0%, var(--bg) 55%);
+    color: var(--text);
+    line-height: 1.7;
+    padding: 32px 16px 64px;
+  }
+  .wrap {
+    max-width: 820px;
+    margin: 0 auto;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 32px 28px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+  }
+  .top {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 18px;
+    margin-bottom: 24px;
+  }
+  .brand {
+    font-size: 13px;
+    letter-spacing: 0.14em;
+    font-weight: 700;
+    color: var(--accent);
+    text-transform: uppercase;
+  }
+  h1 {
+    margin: 6px 0 4px;
+    font-size: 26px;
+    line-height: 1.3;
+  }
+  .meta {
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .lang-btns {
+    display: flex;
+    gap: 8px;
+  }
+  .lang-btns button {
+    background: #1b243b;
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 7px 14px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .lang-btns button.active {
+    background: var(--accent);
+    color: #07101d;
+    border-color: var(--accent);
+  }
+  h2 {
+    margin: 26px 0 10px;
+    font-size: 18px;
+    color: var(--accent);
+  }
+  p, li {
+    color: #d7e0f2;
+    font-size: 15px;
+  }
+  ul, ol {
+    padding-left: 20px;
+    margin: 8px 0 14px;
+  }
+  li { margin-bottom: 6px; }
+  .box {
+    background: rgba(56, 232, 255, 0.06);
+    border: 1px solid rgba(56, 232, 255, 0.25);
+    border-radius: 12px;
+    padding: 16px 18px;
+    margin: 16px 0;
+  }
+  .warn-box {
+    background: rgba(255, 184, 77, 0.08);
+    border: 1px solid rgba(255, 184, 77, 0.35);
+    border-radius: 12px;
+    padding: 16px 18px;
+    margin: 16px 0;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .footer {
+    margin-top: 32px;
+    padding-top: 18px;
+    border-top: 1px solid var(--border);
+    font-size: 13px;
+    color: var(--muted);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  .hidden { display: none; }
+  @media (max-width: 600px) {
+    .wrap { padding: 22px 18px; }
+    h1 { font-size: 22px; }
+  }
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="top">
+      <div>
+        <div class="brand">Vignette Studio · RETRO AVENUE</div>
+        <h1>계정 및 데이터 삭제 안내 · Account Deletion</h1>
+        <div class="meta">App: RETRO AVENUE (com.vignettestudio.retroavenue) · Developer: Vignette Studio</div>
+      </div>
+      <div class="lang-btns">
+        <button id="btn-ko" class="active" onclick="setLang('ko')">한국어</button>
+        <button id="btn-en" onclick="setLang('en')">English</button>
+      </div>
+    </div>
+
+    <section id="content-ko">
+      <p><strong>RETRO AVENUE</strong> 이용자는 언제든지 앱 내에서 즉시 계정과 모든 게임 데이터를 영구 삭제하거나, 앱 삭제 후에도 이메일을 통해 삭제를 요청할 수 있습니다.</p>
+
+      <h2>1. 앱 내에서 즉시 삭제하기 (권장)</h2>
+      <ol>
+        <li><strong>RETRO AVENUE</strong> 앱을 실행하고 메인 로비 우측 상단의 <strong>설정(톱니바퀴)</strong> 아이콘을 누릅니다.</li>
+        <li>계정 영역 하단의 <strong>회원탈퇴</strong> 버튼을 누릅니다.</li>
+        <li>안내 팝업 내용을 확인한 뒤 <strong>탈퇴 확인</strong>을 누르면 즉시 계정이 삭제됩니다. (보안을 위해 Google 또는 Apple 재인증 화면이 표시될 수 있습니다.)</li>
+      </ol>
+
+      <h2>2. 앱을 삭제했거나 접속할 수 없는 경우 (이메일 요청)</h2>
+      <div class="box">
+        아래 이메일로 <strong>계정 삭제 요청</strong>을 보내주시면 본인 확인 후 영업일 기준 7일 이내에 영구 삭제 처리하고 회신해 드립니다.<br /><br />
+        • <strong>수신 이메일:</strong> <a href="mailto:vignettestudio@gmail.com?subject=%5BRETRO%20AVENUE%5D%20계정%20삭제%20요청">vignettestudio@gmail.com</a><br />
+        • <strong>메일 제목:</strong> <code>[RETRO AVENUE] 계정 삭제 요청</code><br />
+        • <strong>필수 기재 내용:</strong> 연동한 Google/Apple 이메일 주소 및 앱 내 닉네임
+      </div>
+
+      <h2>3. 삭제되는 데이터 및 보관 항목 안내</h2>
+      <ul>
+        <li><strong>즉시 영구 삭제되는 데이터:</strong> Firebase 인증 계정(UID·연동 이메일), Cloud Firestore에 저장된 유저 프로필·닉네임·국가 코드·보유 코인 및 티켓·잠금 해제 스킨·게임별 최고 기록·주간 리더보드 등록 기록</li>
+        <li><strong>예외적으로 일정 기간 보관 후 파기되는 데이터:</strong> 1:1 고객문의 및 분쟁·제재 이의신청 내역(첨부 이미지 포함)은 관련 분쟁 대응을 위해 접수일로부터 최대 1년간 보관 후 자동 파기됩니다.</li>
+      </ul>
+
+      <div class="warn-box">
+        <strong>주의:</strong> 삭제된 계정, 게임 기록, 보유 코인·티켓 및 칭호는 복구할 수 없습니다.
+      </div>
+    </section>
+
+    <section id="content-en" class="hidden">
+      <p>Users of <strong>RETRO AVENUE</strong> (by <strong>Vignette Studio</strong>) can permanently delete their account and associated data immediately inside the app, or request deletion by email if the app is no longer installed.</p>
+
+      <h2>1. Delete Account Immediately In-App (Recommended)</h2>
+      <ol>
+        <li>Open <strong>RETRO AVENUE</strong> and tap the <strong>Settings (gear)</strong> icon in the lobby.</li>
+        <li>Tap <strong>Delete Account</strong> in the account section.</li>
+        <li>Confirm the prompt to permanently erase your account. (For security, you may be asked to re-authenticate with Google or Apple.)</li>
+      </ol>
+
+      <h2>2. Request Deletion via Email (If App Is Uninstalled)</h2>
+      <div class="box">
+        Send a deletion request to our support team and we will process it within 7 business days after verifying ownership:<br /><br />
+        • <strong>Email:</strong> <a href="mailto:vignettestudio@gmail.com?subject=%5BRETRO%20AVENUE%5D%20Account%20Deletion%20Request">vignettestudio@gmail.com</a><br />
+        • <strong>Subject:</strong> <code>[RETRO AVENUE] Account Deletion Request</code><br />
+        • <strong>Include:</strong> Your linked Google/Apple email address and in-app nickname.
+      </div>
+
+      <h2>3. Data Deleted vs. Retained</h2>
+      <ul>
+        <li><strong>Permanently Deleted Immediately:</strong> Firebase Auth account (UID &amp; linked email), Cloud Firestore user profile, nickname, country code, Coins &amp; Gold Tickets, unlocked cosmetics, high scores, and weekly leaderboard entries.</li>
+        <li><strong>Retained Temporarily:</strong> 1:1 customer support tickets and attached screenshots are retained for up to 1 year for dispute resolution and customer service records, then permanently deleted.</li>
+      </ul>
+
+      <div class="warn-box">
+        <strong>Warning:</strong> Once deleted, your account, scores, currencies, and unlocked items cannot be recovered.
+      </div>
+    </section>
+
+    <div class="footer">
+      <span>© 2026 Vignette Studio. All rights reserved.</span>
+      <span><a href="./privacy.html">개인정보 처리방침 / Privacy Policy</a></span>
+    </div>
+  </main>
+  <script>
+  function setLang(lang) {
+    document.getElementById('content-ko').classList.toggle('hidden', lang !== 'ko');
+    document.getElementById('content-en').classList.toggle('hidden', lang !== 'en');
+    document.getElementById('btn-ko').classList.toggle('active', lang === 'ko');
+    document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    document.documentElement.lang = lang;
+  }
+  (function() {
+    var navLang = (navigator.language || 'ko').toLowerCase();
+    setLang(navLang.startsWith('ko') ? 'ko' : 'en');
+  })();
+</script>
+</body>
+</html>
